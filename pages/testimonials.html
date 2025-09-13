@@ -1,0 +1,18 @@
+<div class="add-testimonial" data-aos="fade-up">
+    <h4>Have something to say?</h4>
+    <form action="submit_testimonial.php" method="POST" class="testimonial-form">
+      <input type="text" name="name" placeholder="Your Name" required />
+      <input type="text" name="title" placeholder="Title (e.g., Homeowner)" required />
+      <textarea name="message" placeholder="Your testimonial" required></textarea>
+      <label for="rating">Rating:</label>
+      <select name="rating" required>
+        <option value="5">★★★★★</option>
+        <option value="4">★★★★☆</option>
+        <option value="3">★★★☆☆</option>
+        <option value="2">★★☆☆☆</option>
+        <option value="1">★☆☆☆☆</option>
+      </select>
+      <button type="submit">Submit Testimonial</button>
+    </form>
+  </div>
+  
